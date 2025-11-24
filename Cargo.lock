@@ -1276,7 +1276,7 @@ dependencies = [
  "onyx-core",
  "qdrant-client",
  "reqwest",
- "rig-core",
+ "rig-core 0.24.0",
  "rig-qdrant",
  "thiserror 2.0.17",
  "tokio",
@@ -1785,13 +1785,42 @@ dependencies = [
 ]
 
 [[package]]
+name = "rig-core"
+version = "0.24.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "112bd2e51d1fadd16509be2b3d45bfa197725787627f6addcaffe57294f64e18"
+dependencies = [
+ "as-any",
+ "async-stream",
+ "base64",
+ "bytes",
+ "eventsource-stream",
+ "futures",
+ "futures-timer",
+ "glob",
+ "http",
+ "mime_guess",
+ "ordered-float",
+ "pin-project-lite",
+ "reqwest",
+ "schemars",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.17",
+ "tokio",
+ "tracing",
+ "tracing-futures",
+ "url",
+]
+
+[[package]]
 name = "rig-qdrant"
 version = "0.1.29"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "947cb6df6f3159776799f3d35fd975d309499553d8a14d6760ff7200d8382894"
 dependencies = [
  "qdrant-client",
- "rig-core",
+ "rig-core 0.23.1",
  "serde",
  "serde_json",
  "uuid",
