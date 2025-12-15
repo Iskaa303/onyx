@@ -182,7 +182,7 @@ jobs:
           fi
           chmod +x dist/onyx* 2>/dev/null || true
 
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v6
         with:
           name: bins-${{ matrix.build }}
           path: dist
@@ -246,7 +246,7 @@ jobs:
           overwrite: true
 
       - name: Upload binaries as artifact
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         if: env.preview == 'true'
         with:
           name: release
