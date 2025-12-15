@@ -30,11 +30,11 @@ crossterm = "0.29.0"
 
 # AI frameworks
 rig-core = "0.23.1"
-rig-qdrant = "0.1.29"
-qdrant-client = "1.15.0"
+rig-qdrant = "0.1.32"
+qdrant-client = "1.16.0"
 
 # HTTP client
-reqwest = "0.12.24"
+reqwest = "0.12.25"
 
 # Error handling - prefer thiserror for library errors, eyre for applications
 eyre = "0.6.12"

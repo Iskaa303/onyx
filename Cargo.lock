@@ -1276,7 +1276,7 @@ dependencies = [
  "onyx-core",
  "qdrant-client",
  "reqwest",
- "rig-core",
+ "rig-core 0.23.1",
  "rig-qdrant",
  "thiserror 2.0.17",
  "tokio",
@@ -1498,14 +1498,15 @@ dependencies = [
 
 [[package]]
 name = "qdrant-client"
-version = "1.15.0"
+version = "1.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0c53f69cf32af8172f77d707618cdd605e32a4b90cd17f3c6fb48058e2181ad0"
+checksum = "a76499f3e8385dae785d65a0216e0dfa8fadaddd18038adf04f438631683b26a"
 dependencies = [
  "anyhow",
  "derive_builder",
  "futures",
  "futures-util",
+ "parking_lot",
  "prost",
  "prost-types",
  "reqwest",
@@ -1709,9 +1710,9 @@ dependencies = [
 
 [[package]]
 name = "reqwest"
-version = "0.12.24"
+version = "0.12.25"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9d0946410b9f7b082a427e4ef5c8ff541a88b357bc6c637c40db3a68ac70a36f"
+checksum = "b6eff9328d40131d43bd911d42d79eb6a47312002a4daefc9e37f17e74a7701a"
 dependencies = [
  "base64",
  "bytes",
@@ -1785,13 +1786,42 @@ dependencies = [
 ]
 
 [[package]]
-name = "rig-qdrant"
-version = "0.1.29"
+name = "rig-core"
+version = "0.26.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "947cb6df6f3159776799f3d35fd975d309499553d8a14d6760ff7200d8382894"
+checksum = "01be6d1a1f71ac7fb77c1d84bff8f2b54bf51a1e8111935b9c87799c4e8c1970"
+dependencies = [
+ "as-any",
+ "async-stream",
+ "base64",
+ "bytes",
+ "eventsource-stream",
+ "futures",
+ "futures-timer",
+ "glob",
+ "http",
+ "mime_guess",
+ "ordered-float",
+ "pin-project-lite",
+ "reqwest",
+ "schemars",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.17",
+ "tokio",
+ "tracing",
+ "tracing-futures",
+ "url",
+]
+
+[[package]]
+name = "rig-qdrant"
+version = "0.1.32"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5c9f01be5bfc1a10cba19afcbb8dc9075a6e3fc78cad5f4b5483a2d4f145a543"
 dependencies = [
  "qdrant-client",
- "rig-core",
+ "rig-core 0.26.0",
  "serde",
  "serde_json",
  "uuid",
@@ -2474,9 +2504,9 @@ dependencies = [
 
 [[package]]
 name = "tower-http"
-version = "0.6.6"
+version = "0.6.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "adc82fd73de2a9722ac5da747f12383d2bfdb93591ee6c58486e0097890f05f2"
+checksum = "d4e6559d53cc268e5031cd8429d05415bc4cb4aefc4aa5d6cc35fbf5b924a1f8"
 dependencies = [
  "bitflags",
  "bytes",
